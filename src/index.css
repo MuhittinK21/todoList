@@ -1,0 +1,219 @@
+body {
+  background-color: #054239;
+}
+
+
+/* Todo List page */
+
+.todo-list {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 4rem;
+  color: #b9a779;
+}
+
+button {
+  font-size: 1.4rem;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor:pointer;
+  transition: 1 ease;
+}
+.add-button {
+  color: #3d3a3b;
+  background-color: hsl(39, 22%, 49%);
+  font-size: 1.3rem;
+}
+.add-button:hover {
+  background-color: hsl(39, 22%, 39%);
+}
+.edit-button {
+  color: #3d3a3b;
+  background-color: hsl(43, 31%, 60%);
+}
+.edit-button:hover {
+  background-color: hsl(43, 31%, 50%);
+}
+.delete-button {
+  color: #6b1f2a;
+  background-color: hsl(51, 27%, 90%);
+}
+.delete-button:hover {
+  background-color: hsl(51, 27%, 80%);
+}
+
+.edit-button, .delete-button, .add-button {
+  padding: 7px 10px;
+  font-size: 1.3rem;
+  margin-left: 5px;
+}
+
+.save-button, .cancel-button {
+  padding: 7px 10px;
+  font-size: 1.3rem;
+  margin-left: 5px;
+}
+.save-button {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #3d3a3b;
+  background-color: hsl(43, 31%, 60%);
+}
+.save-button:hover {
+  background-color: hsl(43, 31%, 50%);
+}
+.cancel-button {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #6b1f2a;
+  background-color: hsl(43, 31%, 60%);
+}
+.cancel-button:hover {
+  background-color: hsl(43, 31%, 50%);
+}
+
+input[type="text"] {
+  font-size: 1.6rem;
+  padding: 5px;
+  border: 2px solid #988561;
+  border-radius: 50px;
+  color: #161616;
+}
+
+ul {
+  padding: 0;
+}
+li {
+  font-size: 1.7rem;
+  font-weight:bold;
+  padding: 10px;
+  background-color: #edebe0;
+  margin-bottom: 13px;
+  border: 3px solid #988561;
+  border-radius: 10px;
+  display: flex;
+  align-items: center; 
+  color: #3d3a3b;
+}
+
+.text {
+  flex: 1;
+}
+
+.checked{
+  text-decoration: line-through;
+  color: #6b1f2a;
+}
+.check, .checked {
+  margin-right: 25px;
+}
+
+.saveButton {
+  font-weight: bold;
+  color: hsl(51, 27%, 90%);
+  background-color: hsl(39, 22%, 49%);
+  font-size: 1.3rem;
+}
+.saveButton:hover {
+  background-color: hsl(39, 22%, 39%);
+}
+
+
+
+/* List Management page */
+
+.list-management {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #edebe0;
+}
+
+.addList {
+  font-weight: bold;
+  color: #edebe0;
+  background-color: hsl(39, 22%, 49%);
+  font-size: 1.3rem;
+  margin-left: 10px;
+}
+.addList:hover {
+  background-color: hsl(39, 22%, 39%);
+}
+
+.existing-lists {
+  flex: 1;
+}
+
+.deleteList {
+  color: #6b1f2a;
+  background-color: hsl(51, 27%, 90%);
+}
+.deleteList:hover {
+  background-color: hsl(51, 27%, 70%);
+}
+
+.listsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));  /* Responsive grid */
+  margin-top: 20px;
+  gap: 10px;
+}
+.cardList {
+    background-color: hsl(51, 27%, 90%);
+    color: #3d3a3b;
+    border: 1px solid #988561;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    overflow: hidden; /* Ensures borders are rounded correctly */
+    font-size: 1.3rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    cursor: pointer;
+}
+.cardList:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+    background-color: hsl(51, 27%, 80%);
+}
+
+.listIcon {
+  font-size: 3rem;
+  margin-right: 10px;
+  color: #161616;
+}
+.listTitle {
+  flex-grow: 1; /* Allows title to take available space */
+  margin: 0;
+  font-size: 1.5rem;
+  text-overflow: ellipsis; /* Handle long titles */
+  white-space: nowrap;
+  overflow: hidden;
+}
+.checkList {
+  font-size: 0.8rem;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  color: #988561;
+}
+
+.deleteList, .cardList {
+  padding: 7px 10px;
+  font-size: 1.3rem;
+  margin-left: 5px;
+}
